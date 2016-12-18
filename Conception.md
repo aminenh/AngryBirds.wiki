@@ -1,3 +1,3 @@
-* _**# Diagramme de classe :**_
+* _** Diagramme de classe :**_
 
 ![](https://github.com/aminenh/AngryBirds/blob/master/Diagrammedeclasse.png)
